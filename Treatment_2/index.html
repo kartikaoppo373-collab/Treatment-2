@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Layanan Akademik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Form Input Layanan</h2>
+        <form id="layananForm">
+            <div class="form-group">
+                <label for="nama">Nama Mahasiswa:</label>
+                <input type="text" id="nama" required>
+            </div>
+            <div class="form-group">
+                <label for="nim">NIM:</label>
+                <input type="text" id="nim" required>
+            </div>
+            <div class="form-group">
+                <label for="jenisLayanan">Jenis Layanan:</label>
+                <select id="jenisLayanan" required>
+                    <option value="">-- Pilih Layanan --</option>
+                    <option value="Surat Keterangan Aktif">Surat Keterangan Aktif</option>
+                    <option value="Pengajuan Cuti">Pengajuan Cuti</option>
+                    <option value="Legalisir Transkrip">Legalisir Transkrip</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="keterangan">Keterangan Tambahan:</label>
+                <textarea id="keterangan" rows="3" required></textarea>
+            </div>
+            <button type="submit">Submit Data</button>
+        </form>
+        <a href="data.html" class="link-btn">Lihat Data Tabel</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
